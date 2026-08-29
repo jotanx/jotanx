@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Catálogo visual de ferramentas open source para segurança defensiva e pesquisa autorizada." />
+    <title>HACK.STACK — Arsenal open source</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="HACK.STACK, início"><span class="brand-mark">H/</span>HACK.STACK</a>
+      <nav aria-label="Navegação principal">
+        <a href="#ferramentas">Ferramentas</a><a href="#sobre">Sobre</a>
+      </nav>
+      <a class="github-link" href="https://github.com/topics/security-tools" target="_blank" rel="noreferrer">Explorar GitHub <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="eyebrow"><span></span>CURADORIA OPEN SOURCE · 2026</div>
+        <h1>SEU ARSENAL.<br /><em>ORGANIZADO.</em></h1>
+        <p>As ferramentas essenciais de segurança do GitHub, reunidas em um só lugar. Explore, entenda e acesse — sem ruído.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#ferramentas">Explorar ferramentas <span>↓</span></a>
+          <span class="counter"><strong id="tool-count">09</strong> PROJETOS SELECIONADOS</span>
+        </div>
+        <div class="hero-grid" aria-hidden="true"><span>01</span><span>RECON</span><span>02</span><span>ANALYZE</span><span>03</span><span>DEFEND</span></div>
+      </section>
+
+      <section class="catalog" id="ferramentas">
+        <div class="section-heading">
+          <div><span class="kicker">// TOOL INDEX</span><h2>Ferramentas em destaque</h2></div>
+          <p>Projetos consolidados, documentação ativa e comunidade forte.</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar por nome ou função..." autocomplete="off" /></label>
+          <div class="filters" role="group" aria-label="Filtrar por categoria">
+            <button class="active" data-filter="all">Todas</button>
+            <button data-filter="recon">Recon</button><button data-filter="web">Web</button><button data-filter="network">Network</button><button data-filter="defense">Defense</button>
+          </div>
+        </div>
+
+        <div class="tool-list" id="tool-list"></div>
+        <p class="empty" id="empty" hidden>Nenhuma ferramenta encontrada. Tente outro termo.</p>
+      </section>
+
+      <section class="manifesto" id="sobre">
+        <span class="kicker">// NOSSO CRITÉRIO</span>
+        <div><h2>MENOS RUÍDO.<br />MAIS <em>SINAL.</em></h2><p>Cada projeto desta lista é open source, amplamente reconhecido e mantido por comunidades ativas. O foco é aprendizado, diagnóstico e defesa de ambientes que você tem autorização para testar.</p></div>
+        <div class="principles"><span>01 <b>OPEN SOURCE</b></span><span>02 <b>COMUNIDADE ATIVA</b></span><span>03 <b>USO RESPONSÁVEL</b></span></div>
+      </section>
+    </main>
+
+    <footer><a class="brand" href="#top"><span class="brand-mark">H/</span>HACK.STACK</a><p>Feito para quem constrói uma internet mais segura.</p><span>© 2026 · USE COM RESPONSABILIDADE</span></footer>
+
+    <dialog id="demo-modal">
+      <button class="close" aria-label="Fechar demonstração">×</button>
+      <div class="modal-label">DEMONSTRAÇÃO SEGURA</div>
+      <h2 id="modal-title"></h2><p id="modal-description"></p>
+      <div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>localhost — ambiente de laboratório</span></div><pre id="terminal-content"></pre></div>
+      <p class="notice">Esta simulação é apenas educacional e usa um ambiente local fictício. Teste somente sistemas próprios ou com autorização explícita.</p>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
